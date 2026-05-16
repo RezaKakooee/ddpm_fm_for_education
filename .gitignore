@@ -1,3 +1,8 @@
+# Custom files
+.gitignore
+local_storage
+.vscode
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
